@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+  <head>
+    <title>GateKeeper Security</title>
+
+    <script>
+      // Giả lập một tác vụ JS nặng tốn thời gian
+      for (let i = 0; i < 2000000000; i++) {}
+
+      // Code xác thực cũ (chỉ có alert)
+      alert("Hệ thống an ninh đang khởi động...");
+    </script>
+
+    <!-- Nhúng file security.js với defer -->
+    <script src="security.js" defer></script>
+  </head>
+  <body>
+    <h1>Chào mừng đến với hệ thống nội bộ MegaCorp</h1>
+    <p>Nội dung tuyệt mật...</p>
+  </body>
+</html>
